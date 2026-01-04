@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Oxygen Poribar Sherpur
 
-# Run and deploy your AI Studio app
+**Oxygen Poribar** is a volunteer-based organization in Sherpur, Bangladesh.  
+This website showcases their activities, members, events, and donation options.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/16HjKGdZKdMt4EFwNcFpR8hy1JeLUUnMr
+## 🌐 Live Site
+[https://oxygen-poribar.netlify.app](https://oxygen-poribar.netlify.app)
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## 🛠 Tech Stack
+- **Frontend:** React.js (TypeScript)  
+- **Routing:** React Router  
+- **Icons:** Lucide React  
+- **Hosting:** Netlify  
+- **SEO:** Meta tags, sitemap.xml, Google Search Console verified  
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📂 Features
+- Responsive landing page with hero section  
+- Latest activities / blog display  
+- Upcoming events alert  
+- Members directory (photo, name, phone, blood group)  
+- Donation page  
+- SEO optimized  
+
+---
+
+## ⚡ Setup
+```bash
+git clone https://github.com/ahnaf-nakib/oxygen-poribar.git
+cd oxygen-poribar
+npm install
+npm start
