@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta
+      name="google-site-verification"
+      content="OIJj5vZeOMqJPRv9-o0A4IFu48JORzydWQvdYqyYDE0"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oxygen Poribar Sherpur | মানবতার পাশে সবসময়</title>
+    <meta
+      name="description"
+      content="Oxygen Poribar Sherpur NGO Website - মানবতার পাশে সবসময়"
+    />
+    <link
+      rel="icon"
+      type="image/jpeg"
+      href="https://i.ibb.co/7JWtT4d6/183197091-3991565474270990-8294491340823583003-n-1.jpg"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@200;300;400;500;600;700;800&family=Tiro+Bangla:ital@0;1&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Anek Bangla"', "Inter", "sans-serif"],
+              bengali: ['"Anek Bangla"', "sans-serif"],
+              serif: ['"Tiro Bangla"', "serif"],
+            },
+            colors: {
+              brand: {
+                green: "#10B981", // Emerald 500
+                darkGreen: "#047857", // Emerald 700
+                blue: "#0EA5E9", // Sky 500
+                darkBlue: "#0369A1", // Sky 700
+                soft: "#F0FDF4", // Emerald 50
+              },
+            },
+            animation: {
+              "fade-in-up": "fadeInUp 0.5s ease-out forwards",
+              "scale-in": "scaleIn 0.3s ease-out forwards",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Anek Bangla", "Inter", sans-serif;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Anek Bangla", sans-serif;
+      }
+      .font-serif-bangla {
+        font-family: "Tiro Bangla", serif;
+      }
+
+      /* Custom Animations */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes scaleIn {
+        from {
+          opacity: 0;
+          transform: scale(0.95);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      .animate-fade-in-up {
+        opacity: 0; /* Start hidden */
+        animation: fadeInUp 0.6s ease-out forwards;
+      }
+
+      .animate-scale-in {
+        animation: scaleIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      /* Stagger Delays */
+      .delay-100 {
+        animation-delay: 100ms;
+      }
+      .delay-200 {
+        animation-delay: 200ms;
+      }
+      .delay-300 {
+        animation-delay: 300ms;
+      }
+      .delay-400 {
+        animation-delay: 400ms;
+      }
+      .delay-500 {
+        animation-delay: 500ms;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "react/": "https://esm.sh/react@^19.2.3/",
+          "react": "https://esm.sh/react@^19.2.3",
+          "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+          "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+          "react-router-dom": "https://esm.sh/react-router-dom@6.28.0",
+          "html-to-image": "https://esm.sh/html-to-image@1.11.11",
+          "firebase/app": "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js",
+          "firebase/firestore": "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js",
+          "firebase/": "https://esm.sh/firebase@^12.7.0/"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
